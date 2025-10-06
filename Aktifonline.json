@@ -1,0 +1,27 @@
+{
+  "showDialog": true,
+  "title": "🔐 Secure Login",
+  "description": "Please login to continue using this app.",
+  "button": "LOGIN",
+  "toast": "✅ Successfully Logged In!",
+  "renewUrl": "https://wa.me/6285711820977",
+  "devices": [
+    {
+      "device_id": "bsbns",
+      "username": "dpmods",
+      "password": "12345",
+      "expire_date": "2045-10-20"
+    },
+    {
+      "device_id": "abcdef9876543210",
+      "username": "demo",
+      "password": "demo123",
+      "expire_date": "2026-04-15"
+    },
+    {
+      "device_id": "testdevice11223344",
+      "username": "user",
+      "password": "pass",
+      "expire_date": "2026-06-01"
+    }
+  ]
